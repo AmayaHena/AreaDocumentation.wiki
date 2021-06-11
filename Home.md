@@ -1,4 +1,4 @@
-Welcome to the B-YEP-500-PAR-5-1-area-thomas.pean wiki!
+Welcome to the Area wiki!
 
 In this wiki, you can find documentation about:
 
